@@ -3885,6 +3885,36 @@
               }
             }
           ]
+        },
+        {
+          "episode_id": "1706",
+          "air_date": "November 25, 2026",
+          "reviews": [
+            {
+              "movie": "Focker-In-Law",
+              "wikipedia_link": "https://en.wikipedia.org/wiki/Focker-in-Law",
+              "ratings": {
+                "Tim": "Unrated",
+                "Gregg": "5 Firkin Bags"
+              }
+            },
+            {
+              "movie": "Hershey",
+              "wikipedia_link": "https://en.wikipedia.org/wiki/Hershey_(film)",
+              "ratings": {
+                "Tim": "Tag on to Gregg's Rating",
+                "Gregg": "4 Bags, 1 Bag of Skinny Pop"
+              }
+            },
+            {
+              "movie": "Hexed",
+              "wikipedia_link": "https://en.wikipedia.org/wiki/Hexed_(2026_film)",
+              "ratings": {
+                "Tim": "Unrated",
+                "Gregg": "5 Bags"
+              }
+            }
+          ]
         }
       ]
     }

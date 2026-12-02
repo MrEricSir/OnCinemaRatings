@@ -3895,7 +3895,8 @@
               "wikipedia_link": "https://en.wikipedia.org/wiki/Focker-in-Law",
               "ratings": {
                 "Tim": "Unrated",
-                "Gregg": "5 Firkin Bags"
+                "Gregg": "5 Firkin Bags",
+                "Mark": "Unrated",
               }
             },
             {
@@ -3903,7 +3904,8 @@
               "wikipedia_link": "https://en.wikipedia.org/wiki/Hershey_(film)",
               "ratings": {
                 "Tim": "Tag on to Gregg's Rating",
-                "Gregg": "4 Bags, 1 Bag of Skinny Pop"
+                "Gregg": "4 Bags, 1 Bag of Skinny Pop",
+                "Mark": "Unrated",
               }
             },
             {
@@ -3911,7 +3913,34 @@
               "wikipedia_link": "https://en.wikipedia.org/wiki/Hexed_(2026_film)",
               "ratings": {
                 "Tim": "Unrated",
-                "Gregg": "5 Bags"
+                "Gregg": "5 Bags",
+                "Mark": "Unrated",
+              }
+            }
+          ]
+        },
+        {
+          "episode_id": "1707",
+          "air_date": "December 2, 2026",
+          "reviews": [
+            {
+              "movie": "The Man With the Bag",
+              "wikipedia_link": "https://en.wikipedia.org/wiki/The_Man_with_the_Bag_(film)",
+              "ratings": {
+                "Tim": "Unrated",
+                "Gregg": "5 Bags",
+                "Mark": "Unrated",
+                "Joe": "Unrated",
+              }
+            },
+            {
+              "movie": "Flavia",
+              "wikipedia_link": "https://en.wikipedia.org/wiki/Flavia_(film)",
+              "ratings": {
+                "Tim": "Unrated",
+                "Gregg": "Unrated",
+                "Mark": "Unrated",
+                "Joe": "Unrated",
               }
             }
           ]
